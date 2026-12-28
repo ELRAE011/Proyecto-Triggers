@@ -61,5 +61,5 @@ Todo está en `proyecto triggers.txt`. Copia y ejecuta cada sección por separad
 ## Límites
 
 - Los usuarios de prueba no tienen contraseña y tienen todos los permisos. Úsalo solo en una base local.
-- Si se elimina una empresa, sus proveedores y productos se borran en cascada, pero esos borrados no quedan en la auditoría: MariaDB no activa los triggers en los cambios hechos por llaves foráneas.
+- Si se elimina una empresa, sus proveedores y productos se borran en cascada, pero esos borrados no quedan en la auditoría: en las versiones de MariaDB de 2023, los cambios hechos por llaves foráneas no activan los triggers. Las versiones más recientes podrían comportarse distinto.
 - Los datos de ejemplo son inventados.
